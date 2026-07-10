@@ -1,0 +1,31 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+
+# Xcode build output
+build/
+DerivedData/
+*.xcworkspace/xcuserdata/
+**/xcuserdata/
+
+# Xcode user-specific settings
+*.xcuserstate
+*.xcscmblueprint
+*.moved-aside
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# CocoaPods / Carthage (如未使用可忽略)
+Pods/
+Carthage/Build/
+
+# 其他
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
