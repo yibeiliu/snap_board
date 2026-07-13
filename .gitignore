@@ -29,3 +29,6 @@ Carthage/Build/
 *.ipa
 *.dSYM.zip
 *.dSYM
+
+# 误入的无关文件
+lark_auth_qr.png
